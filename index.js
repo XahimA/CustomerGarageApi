@@ -82,10 +82,13 @@ app.get('/users', (req, res) => {
     count: Object.keys(deviceTokens).length
   });
 });
-
-app.listen(3000, () => {
-  console.log('Server running on port 3000');
-  console.log('Register: POST http://localhost:3000/register/{user}');
-  console.log('Ring: GET http://localhost:3000/ring/{user}');
-  console.log('Users: GET http://localhost:3000/users');
+app.listen(3000, '0.0.0.0', () => {
+  console.log('======================================');
+  console.log(' Server running on port 3000');
+  console.log(' Public APIs available at:');
+  console.log(` Register: POST http://20.40.57.68:3000/register/{user}`);
+  console.log(` Ring: GET http://20.40.57.68:3000/ring/{user}`);
+  console.log(` Users: GET http://20.40.57.68:3000/users`);
+  console.log('======================================');
 });
+
