@@ -54,3 +54,11 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+
+
+cgkey.pem
+firebase-service-account.json
+.gitignore
+.gitignore
+appsettings.json
